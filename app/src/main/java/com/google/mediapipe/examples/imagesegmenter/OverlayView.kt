@@ -106,7 +106,7 @@ class OverlayView(context: Context?, attrs: AttributeSet?) :
 
         // Scale the resulting bitmap to fit the view
         scaleBitmap =
-            smallBitmap?.let { Bitmap.createScaledBitmap(it, scaleWidth, scaleHeight, false) }
+            smallBitmap?.let {  Bitmap.createScaledBitmap(it, scaleWidth, scaleHeight, false) }
     }
 
     private fun cropBitmapWithMask(original: Bitmap, mask: Bitmap?, style: String): Bitmap? {

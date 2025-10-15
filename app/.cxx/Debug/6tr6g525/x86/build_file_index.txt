@@ -1,0 +1,1 @@
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/CMakeLists.txt

@@ -101,7 +101,7 @@ class GalleryFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
             getContent.launch(arrayOf("image/*", "video/*"))
             updateDisplayView(MediaType.UNKNOWN)
         }
-        initBottomSheetControls()
+
     }
 
     override fun onPause() {
@@ -115,48 +115,7 @@ class GalleryFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
         setUiEnabled(true)
     }
 
-    private fun initBottomSheetControls() {
 
-        // When clicked, change the underlying hardware used for inference. Current options are CPU
-        // GPU, and NNAPI
-        fragmentGalleryBinding.bottomSheetLayout.spinnerDelegate.setSelection(
-            viewModel.currentDelegate, false
-        )
-        fragmentGalleryBinding.bottomSheetLayout.spinnerDelegate.onItemSelectedListener =
-            object : AdapterView.OnItemSelectedListener {
-                override fun onItemSelected(
-                    p0: AdapterView<*>?, p1: View?, p2: Int, p3: Long
-                ) {
-
-                    viewModel.setDelegate(p2)
-                    stopAllTasks()
-                }
-
-                override fun onNothingSelected(p0: AdapterView<*>?) {/* no op */
-                }
-            }
-
-        fragmentGalleryBinding.bottomSheetLayout.spinnerModel.setSelection(
-            viewModel.currentModel, false
-        )
-
-        fragmentGalleryBinding.bottomSheetLayout.spinnerModel.onItemSelectedListener =
-            object : AdapterView.OnItemSelectedListener {
-                override fun onItemSelected(
-                    parent: AdapterView<*>?,
-                    view: View?,
-                    position: Int,
-                    id: Long
-                ) {
-                    viewModel.setModel(position)
-                    stopAllTasks()
-                }
-
-                override fun onNothingSelected(parent: AdapterView<*>?) {
-                    /* no op */
-                }
-            }
-    }
 
     private fun stopAllTasks() {
         // cancel all jobs
@@ -196,8 +155,6 @@ class GalleryFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
 
         imageSegmenterHelper = ImageSegmenterHelper(
             context = requireContext(),
-            runningMode = RunningMode.IMAGE,
-            currentDelegate = viewModel.currentDelegate,
             imageSegmenterListener = this
         )
 
@@ -229,8 +186,6 @@ class GalleryFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
 
         imageSegmenterHelper = ImageSegmenterHelper(
             context = requireContext(),
-            runningMode = RunningMode.VIDEO,
-            currentDelegate = viewModel.currentDelegate,
             imageSegmenterListener = this
         )
 

@@ -65,7 +65,6 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
 
     override fun onResume() {
         super.onResume()
-
         if (!PermissionsFragment.hasPermissions(requireContext())) {
             Navigation.findNavController(
                 requireActivity(), R.id.fragment_container
@@ -82,8 +81,8 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
 
     override fun onPause() {
         // save ImageSegmenter settings
-        viewModel.setDelegate(imageSegmenterHelper.currentDelegate)
-        viewModel.setModel(imageSegmenterHelper.currentModel)
+//        /*viewModel.setDelegate(imageSegmenterHelper.currentDelegate)
+//        viewModel.setModel(imageSegmenterHelper.currentModel)*/
         super.onPause()
 
         // Close the image segmenter and release resources
@@ -125,9 +124,9 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
         backgroundExecutor?.execute {
             imageSegmenterHelper = ImageSegmenterHelper(
                 context = requireContext(),
-                runningMode = RunningMode.LIVE_STREAM,
+                /*runningMode = RunningMode.LIVE_STREAM,
                 currentModel = viewModel.currentModel,
-                currentDelegate = viewModel.currentDelegate,
+                currentDelegate = viewModel.currentDelegate,*/
                 imageSegmenterListener = this
             )
 
@@ -138,7 +137,7 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
         }
         fragmentCameraBinding.overlayView.setRunningMode(RunningMode.LIVE_STREAM)
         // Attach listeners to UI control widgets
-        initBottomSheetControls()
+        //initBottomSheetControls()
     }
 
     // Initialize CameraX, and prepare to bind the camera use cases
@@ -156,51 +155,6 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
         )
     }
 
-    private fun initBottomSheetControls() {
-
-        // When clicked, change the underlying hardware used for inference. Current options are CPU
-        // GPU, and NNAPI
-        fragmentCameraBinding.bottomSheetLayout.spinnerDelegate.setSelection(
-            viewModel.currentDelegate, false
-        )
-        fragmentCameraBinding.bottomSheetLayout.spinnerDelegate.onItemSelectedListener =
-            object : AdapterView.OnItemSelectedListener {
-                override fun onItemSelected(
-                    parent: AdapterView<*>?,
-                    view: View?,
-                    position: Int,
-                    id: Long
-                ) {
-                    imageSegmenterHelper.currentDelegate = position
-                    updateControlsUi()
-                }
-
-                override fun onNothingSelected(parent: AdapterView<*>?) {
-                    /* no op */
-                }
-            }
-
-        fragmentCameraBinding.bottomSheetLayout.spinnerModel.setSelection(
-            viewModel.currentModel, false
-        )
-
-        fragmentCameraBinding.bottomSheetLayout.spinnerModel.onItemSelectedListener =
-            object : AdapterView.OnItemSelectedListener {
-                override fun onItemSelected(
-                    parent: AdapterView<*>?,
-                    view: View?,
-                    position: Int,
-                    id: Long
-                ) {
-                    imageSegmenterHelper.currentModel = position
-                    updateControlsUi()
-                }
-
-                override fun onNothingSelected(parent: AdapterView<*>?) {
-                    /* no op */
-                }
-            }
-    }
 
     // Update the values displayed in the bottom sheet. Reset segmenter.
     private fun updateControlsUi() {
@@ -276,9 +230,9 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
             Toast.makeText(requireContext(), error, Toast.LENGTH_SHORT).show()
 
             if (errorCode == ImageSegmenterHelper.GPU_ERROR) {
-                fragmentCameraBinding.bottomSheetLayout.spinnerDelegate.setSelection(
+                /*fragmentCameraBinding.bottomSheetLayout.spinnerDelegate.setSelection(
                     ImageSegmenterHelper.DELEGATE_CPU, false
-                )
+                )*/
             }
         }
     }
@@ -288,8 +242,8 @@ class CameraFragment : Fragment(), ImageSegmenterHelper.SegmenterListener {
         resultBundle: ImageSegmenterHelper.ResultBundle
     ) {
         _fragmentCameraBinding?.let { binding ->
-            binding.bottomSheetLayout.inferenceTimeVal.text =
-                String.format("%d ms", resultBundle.inferenceTime)
+            /*binding.bottomSheetLayout.inferenceTimeVal.text =
+                String.format("%d ms", resultBundle.inferenceTime)*/
             binding.overlayView.setResults(
                 originalBitmap,
                 resultBundle.results,

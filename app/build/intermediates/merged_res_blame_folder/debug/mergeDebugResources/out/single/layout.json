@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/fragment_gallery.xml",
+        "source": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/fragment_camera.xml",
+        "source": "com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/fragment_camera.xml",
+        "source": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/info_bottom_sheet.xml",
+        "source": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/info_bottom_sheet.xml"
+    },
+    {
+        "merged": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-mergeDebugResources-49:/layout/item_color_labels.xml",
+        "source": "/Users/jeevankumar/.gradle/daemon/8.12/com.google.mediapipe.examples.imagesegmenter.app-main-52:/layout/item_color_labels.xml"
+    }
+]

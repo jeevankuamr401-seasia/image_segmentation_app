@@ -1,0 +1,25 @@
+# ninja log v5
+3	669	1760420694443388507	CMakeFiles/imagesegmentation.dir/JniEntryPoints.cpp.o	fff375e049668e1f
+3	1217	1760420694986221016	CMakeFiles/imagesegmentation.dir/Lut3d.cpp.o	1670718eb20cd661
+4	1233	1760420695011675262	CMakeFiles/imagesegmentation.dir/RenderScriptToolkit.cpp.o	faf92981593fc4c1
+0	1245	1760420695023646511	CMakeFiles/imagesegmentation.dir/Blend.cpp.o	1f9033a97a33c4fd
+3	1248	1760420695026748510	CMakeFiles/imagesegmentation.dir/Lut.cpp.o	bba3599bcb7cc0a
+2	1277	1760420695054168173	CMakeFiles/imagesegmentation.dir/Convolve5x5.cpp.o	2c7b7de37018fe03
+1	1326	1760420695095170001	CMakeFiles/imagesegmentation.dir/ColorMatrix.cpp.o	1d2486af5a961694
+1248	1345	1760420695124892580	CMakeFiles/imagesegmentation.dir/Blend_advsimd.S.o	ebc9bf0de5bb7ac9
+1	1398	1760420695175919948	CMakeFiles/imagesegmentation.dir/Convolve3x3.cpp.o	54d66e3f535ea83d
+2	1417	1760420695193832487	CMakeFiles/imagesegmentation.dir/Histogram.cpp.o	e3a4ed8ff68174bf
+1345	1420	1760420695201919278	CMakeFiles/imagesegmentation.dir/Convolve_advsimd.S.o	34676fdd90f786a0
+1278	1422	1760420695200570153	CMakeFiles/imagesegmentation.dir/Blur_advsimd.S.o	e0edc17d627eef30
+1326	1431	1760420695211968818	CMakeFiles/imagesegmentation.dir/ColorMatrix_advsimd.S.o	ffff4076d6b0e3d4
+1	1440	1760420695216642734	CMakeFiles/imagesegmentation.dir/Blur.cpp.o	e32df5a1f9b299ee
+1422	1477	1760420695258176729	CMakeFiles/cpufeatures.dir/Users/jeevankumar/Library/Android/sdk/ndk/27.0.12077973/sources/android/cpufeatures/cpu-features.c.o	1249d068c9b6cf70
+1398	1478	1760420695258543062	CMakeFiles/imagesegmentation.dir/Lut3d_advsimd.S.o	108bd27434e102d3
+1421	1501	1760420695282266559	CMakeFiles/imagesegmentation.dir/YuvToRgb_advsimd.S.o	a9995a81b4846f1
+1417	1502	1760420695283570267	CMakeFiles/imagesegmentation.dir/Resize_advsimd.S.o	d0bf1624d93aef9d
+1233	1522	1760420695302196598	CMakeFiles/imagesegmentation.dir/Utils.cpp.o	47bfa18e9bb18729
+672	1581	1760420695355341965	CMakeFiles/imagesegmentation.dir/Resize.cpp.o	298355a9d24e51c6
+1246	1930	1760420695706108501	CMakeFiles/imagesegmentation.dir/YuvToRgb.cpp.o	788c6fecda02480b
+1219	2046	1760420695822992277	CMakeFiles/imagesegmentation.dir/TaskProcessor.cpp.o	e347566eee2ea8e
+1477	2099	1760420695881928000	libcpufeatures.a	e823d279cf66a5d7
+2099	2270	1760420696047300163	/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/build/intermediates/cxx/Debug/6tr6g525/obj/arm64-v8a/libimagesegmentation.so	b2ceba248d13f06f

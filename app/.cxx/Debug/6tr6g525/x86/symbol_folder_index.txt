@@ -1,0 +1,1 @@
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/build/intermediates/cxx/Debug/6tr6g525/obj/x86

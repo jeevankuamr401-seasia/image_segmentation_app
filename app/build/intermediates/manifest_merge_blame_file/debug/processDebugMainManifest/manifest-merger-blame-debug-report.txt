@@ -1,0 +1,238 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3    ~ Copyright 2023 The TensorFlow Authors. All Rights Reserved.
+4    ~
+5    ~ Licensed under the Apache License, Version 2.0 (the "License");
+6    ~ you may not use this file except in compliance with the License.
+7    ~ You may obtain a copy of the License at
+8    ~
+9    ~       http://www.apache.org/licenses/LICENSE-2.0
+10    ~
+11    ~ Unless required by applicable law or agreed to in writing, software
+12    ~ distributed under the License is distributed on an "AS IS" BASIS,
+13    ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+14    ~ See the License for the specific language governing permissions and
+15    ~ limitations under the License.
+16-->
+17<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+18    xmlns:dist="http://schemas.android.com/apk/distribution"
+19    package="com.google.mediapipe.examples.imagesegmenter"
+20    android:versionCode="1"
+21    android:versionName="1.0" >
+22
+23    <uses-sdk
+24        android:minSdkVersion="24"
+25        android:targetSdkVersion="34" />
+26
+27    <!-- Enable instant app support -->
+28    <dist:module dist:instant="true" />
+28-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:22:5-40
+28-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:22:18-37
+29
+30    <!-- Declare features -->
+31    <uses-feature android:name="android.hardware.camera" />
+31-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:25:5-60
+31-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:25:19-57
+32
+33    <!-- Declare permissions -->
+34    <uses-permission android:name="android.permission.CAMERA" />
+34-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:28:5-65
+34-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:28:22-62
+35    <uses-permission android:name="android.permission.REORDER_TASKS" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+35-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:24:5-72
+35-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:24:22-69
+36    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+37    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+37-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:25:5-79
+37-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:25:22-76
+38    <uses-permission android:name="android.permission.INTERNET" />
+38-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:26:5-67
+38-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:26:22-64
+39
+40    <application
+40-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:30:5-60:19
+41        android:allowBackup="true"
+41-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:31:9-35
+42        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+42-->[androidx.core:core:1.8.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/032efce52684267f386ef6be8b61c983/transformed/core-1.8.0/AndroidManifest.xml:24:18-86
+43        android:debuggable="true"
+44        android:extractNativeLibs="false"
+45        android:icon="@mipmap/ic_launcher"
+45-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:32:9-43
+46        android:label="@string/app_name"
+46-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:33:9-41
+47        android:supportsRtl="true"
+47-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:34:9-35
+48        android:taskAffinity=""
+48-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:35:9-32
+49        android:testOnly="true" >
+50        <activity
+50-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:38:9-59:20
+51            android:name="com.google.mediapipe.examples.imagesegmenter.MainActivity"
+51-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:39:13-85
+52            android:clearTaskOnLaunch="true"
+52-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:40:13-45
+53            android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+53-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:41:13-91
+54            android:exported="true"
+54-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:42:13-36
+55            android:resizeableActivity="true"
+55-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:43:13-46
+56            android:rotationAnimation="seamless"
+56-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:44:13-49
+57            android:theme="@style/AppTheme" >
+57-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:45:13-44
+58
+59            <!-- Main app intent filter -->
+60            <intent-filter>
+60-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:49:13-53:29
+61                <action android:name="android.intent.action.MAIN" />
+61-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:50:17-69
+61-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:50:25-66
+62
+63                <category android:name="android.intent.category.LAUNCHER" />
+63-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:17-77
+63-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:27-74
+64            </intent-filter>
+65
+66            <!-- Declare notch support -->
+67            <meta-data
+67-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:56:13-58:40
+68                android:name="android.notch_support"
+68-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:57:17-53
+69                android:value="true" />
+69-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:58:17-37
+70        </activity>
+71
+72        <uses-library
+72-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:25:9-27:40
+73            android:name="androidx.window.extensions"
+73-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:26:13-54
+74            android:required="false" />
+74-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:27:13-37
+75        <uses-library
+75-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:28:9-30:40
+76            android:name="androidx.window.sidecar"
+76-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:29:13-51
+77            android:required="false" />
+77-->[androidx.window:window:1.1.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/78ba54195c494df74c3fba9cfb95b56f/transformed/window-1.1.0-alpha02/AndroidManifest.xml:30:13-37
+78
+79        <service
+79-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:25:9-34:19
+80            android:name="androidx.camera.core.impl.MetadataHolderService"
+80-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:26:13-75
+81            android:enabled="false"
+81-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:27:13-36
+82            android:exported="false" >
+82-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:28:13-37
+83            <meta-data
+83-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:31:13-33:89
+84                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+84-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:32:17-103
+85                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+85-->[androidx.camera:camera-camera2:1.2.0-alpha02] /Users/jeevankumar/.gradle/caches/8.12/transforms/02544a9cfdbfba776f2ee4b0ec5c59c0/transformed/camera-camera2-1.2.0-alpha02/AndroidManifest.xml:33:17-86
+86        </service>
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:26:9-34:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:27:13-67
+90            android:authorities="com.google.mediapipe.examples.imagesegmenter.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:28:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:29:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:31:13-33:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:32:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.0.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f88e237a999e75e52214f8ea01f8d5bd/transformed/emoji2-1.0.0/AndroidManifest.xml:33:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/b8588e52212c532f3f6133c4c6623206/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:31:13-33:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/b8588e52212c532f3f6133c4c6623206/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:32:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/b8588e52212c532f3f6133c4c6623206/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:33:17-49
+98        </provider>
+99
+100        <activity
+100-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:27:9-34:20
+101            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+101-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:28:13-99
+102            android:exported="true"
+102-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:29:13-36
+103            android:theme="@style/WhiteBackgroundTheme" >
+103-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:30:13-56
+104            <intent-filter android:priority="-100" >
+104-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:13-33:29
+104-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:28-51
+105                <category android:name="android.intent.category.LAUNCHER" />
+105-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:17-77
+105-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:27-74
+106            </intent-filter>
+107        </activity>
+108        <activity
+108-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:35:9-42:20
+109            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+109-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:36:13-95
+110            android:exported="true"
+110-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:37:13-36
+111            android:theme="@style/WhiteBackgroundTheme" >
+111-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:38:13-56
+112            <intent-filter android:priority="-100" >
+112-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:13-33:29
+112-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:28-51
+113                <category android:name="android.intent.category.LAUNCHER" />
+113-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:17-77
+113-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:27-74
+114            </intent-filter>
+115        </activity>
+116        <activity
+116-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:43:9-50:20
+117            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+117-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:44:13-103
+118            android:exported="true"
+118-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:45:13-36
+119            android:theme="@style/WhiteBackgroundDialogTheme" >
+119-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:46:13-62
+120            <intent-filter android:priority="-100" >
+120-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:13-33:29
+120-->[androidx.test:core:1.5.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/094b77b45d91873958234e0afd0c11bd/transformed/core-1.5.0/AndroidManifest.xml:31:28-51
+121                <category android:name="android.intent.category.LAUNCHER" />
+121-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:17-77
+121-->/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/AndroidManifest.xml:52:27-74
+122            </intent-filter>
+123        </activity>
+124
+125        <service
+125-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:29:9-35:19
+126            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+126-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:30:13-103
+127            android:exported="false" >
+127-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:31:13-37
+128            <meta-data
+128-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:32:13-34:39
+129                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+129-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:33:17-94
+130                android:value="cct" />
+130-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/f3a8dc89deb4fe021c43160814cc61db/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:34:17-36
+131        </service>
+132        <service
+132-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:26:9-30:19
+133            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+133-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:27:13-117
+134            android:exported="false"
+134-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:28:13-37
+135            android:permission="android.permission.BIND_JOB_SERVICE" >
+135-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:29:13-69
+136        </service>
+137
+138        <receiver
+138-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:32:9-34:40
+139            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+139-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:33:13-132
+140            android:exported="false" />
+140-->[com.google.android.datatransport:transport-runtime:3.1.0] /Users/jeevankumar/.gradle/caches/8.12/transforms/1bc3033e4286f18f79a6d0df652e60c7/transformed/transport-runtime-3.1.0/AndroidManifest.xml:34:13-37
+141    </application>
+142
+143</manifest>

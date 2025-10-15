@@ -1,0 +1,7 @@
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/Blend_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/Blur_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/ColorMatrix_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/Convolve_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/Lut3d_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/Resize_advsimd.S
+/Users/jeevankumar/Documents/Demo_project/Android_project/Mediapipe_Live_Selfie_Segmentation/app/src/main/cpp/YuvToRgb_advsimd.S
